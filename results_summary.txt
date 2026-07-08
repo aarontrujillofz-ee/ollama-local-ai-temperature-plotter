@@ -1,0 +1,11 @@
+Temperature Summary
+-------------------
+Minimum temperature: 24.90 °C
+Maximum temperature: 51.30 °C
+Average temperature: 34.88 °C
+Overall result: FAIL
+
+Status Counts
+NORMAL: 4
+WARN: 1
+FAIL: 1
